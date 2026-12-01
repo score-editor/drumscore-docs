@@ -26,7 +26,7 @@ Several of the items below need the Studio Edition, as the productivity features
 
 These are for scores made in the `Standard` general layout. A score keeps the general layout it was created with.
 
-- **Several instruments on one system.** In the `Notation` pane, `Add Instrument` adds a `Snare`, `Tenor` or `Bass` to the score. A new score has a line for each on every system. In a score you already have, right-click a line and use `Staff Line` ▸ `Instruments` to put the new instrument on that line or on the whole tune. A bracket joins the lines of a system. `Show names` writes each instrument's name at the left, and `Join Barlines` runs the barlines through the gap between the lines. `View` ▸ `Instruments` hides or shows each instrument's lines.
+- **Several instruments on one system.** In the `Notation` pane, `Add Instrument` adds a `Snare`, `Tenor` or `Bass` to the score. Every system of the score is then written for it, in a score you already have as well as in a new one. Each row's `On every system` box says whether that is still so, and clearing it takes the instrument off every system while leaving it in the table; a system's own `Instruments` menu puts one on that system alone. A bracket joins the lines of a system. `Show names` writes each instrument's name at the left, and `Join Barlines` runs the barlines through the gap between the lines. `View` ▸ `Instruments` hides or shows each instrument's lines.
 - **The tenor on five lines.** A tenor's `Stave` can be `One line` or `Five lines`. On five lines it is written in the bass clef, each note at its pitch. Choose before you write: once the instrument has notes, its stave cannot be changed.
 
 See [Instruments and Staves](topic:instruments).
