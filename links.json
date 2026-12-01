@@ -1,0 +1,9 @@
+{
+ "_comment": "Outward links the application and the guide point at THROUGH this site, so that where they go can be changed without a release. Each becomes https://support.drumscore.scot/docs/go/<name>/. A name may not be a version address (v4, next, 4.0.1...): the build refuses.",
+ "links": {
+  "discord": {
+   "to": "https://discord.gg/EurXgqUMVP",
+   "title": "Drum Score Editor on Discord"
+  }
+ }
+}

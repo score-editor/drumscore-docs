@@ -36,6 +36,11 @@ for the 4.0 release; French and German follow. The guide for 3.6 and earlier is 
   `![The New Score window](images/new-score.png)` for a picture. A file to download, such as an example score, is kept under
   `examples/` and linked as `[the score](examples/v4/name.ds)`. Anything else that is not a full
   web address is refused by the build.
+- **An outward link** — a web address off this site that the application or the guide points at —
+  is named in `links.json` and written as `https://support.drumscore.scot/docs/go/<name>/`. Nothing
+  we ship names the far end, so a Discord invite that expires, a server that moves or a forum that
+  is replaced is changed here instead of in a release that somebody installed a year ago. A name
+  that is also a version address, or an address that is not `https`, is refused by the build.
 - **A translation** is the same file name in `fr/v4/` or `de/v4/` with the same `topic`. Pages not
   yet translated fall back to English by themselves.
 
