@@ -27,6 +27,11 @@ What it writes, under the output folder (served as https://support.drumscore.sco
                                             application made before its release arrives somewhere.
     go/v4/...                               what 4.0.0 opens: pinned, see above
     go/next/...                             what a development build opens
+    go/<name>/index.html                    an OUTWARD link, from links.json: a redirect off this
+                                            site altogether, so that a web address the application
+                                            or the guide points at can be changed here instead of
+                                            in a release. A name that is also a version address is
+                                            refused.
     v4/<lang>/<topic>/index.html            the address the guide had before it kept versions: a
                                             redirect to the latest
     assets/                                 the stylesheet
@@ -367,6 +372,22 @@ def editions(scratch):
     return released, Edition(NEXT, said["next"], NEXT, ROOT), pinned
 
 
+def outward():
+    """The outward links, by name: where each goes and what its page is called.
+
+    <p>They exist so that nothing we ship has to name a web address that may change. A Discord
+    invite expires; a server moves; a forum is replaced. The application names
+    ``.../docs/go/discord/`` once and for good, and which door that opens is settled here, in a
+    file, rather than in a build of the application somebody installed a year ago.
+    """
+    said = json.loads((ROOT / "links.json").read_text(encoding="utf-8"))
+    links = {name: link for name, link in said["links"].items() if not name.startswith("_")}
+    for name, link in links.items():
+        if not str(link.get("to", "")).startswith("https://"):
+            raise Refused(f"outward link {name} does not go to an https address")
+    return links
+
+
 def redirect(out, at, to_dir, lang, title, offline):
     (out / at).mkdir(parents=True, exist_ok=True)
     (out / at / "index.html").write_text(REDIRECT.format(
@@ -415,6 +436,21 @@ def build(out, release=False, offline=False):
                     redirect(out, f"go/{address}/{lang}/{topic}", page_dir(edition, spoken, topic), spoken,
                              edition.pages[spoken][topic][0]["title"], offline)
                     addresses += 1
+        # OUTWARD LINKS, which go off this site. The guard is the point of putting them here: a
+        # name that is also a version address would quietly shadow every topic under it, and the
+        # application would arrive at Discord asking for its help page.
+        links = outward()
+        for name, link in sorted(links.items()):
+            if name in answered:
+                raise Refused(f"outward link {name} is also a version address ({answered[name].version})")
+            (out / "go" / name).mkdir(parents=True, exist_ok=True)
+            # ITS OWN WORDS. A reader who sees this page at all is on a slow connection or has
+            # refresh turned off, and "Opening the help page" would be a lie: this one leaves the
+            # site. English only, because an outward link has no per-language door.
+            (out / "go" / name / "index.html").write_text(REDIRECT.format(
+                lang=FALLBACK, title=html.escape(link["title"]), to=html.escape(link["to"]),
+                moved=f"Taking you to {html.escape(link['title'])}.",
+                go="Go there now"), encoding="utf-8")
         # WHERE THE GUIDE WAS before it kept versions, for bookmarks and links from elsewhere: the
         # latest, whatever that is by then.
         for lang in LANGUAGES:
@@ -437,9 +473,10 @@ def build(out, release=False, offline=False):
             + ", ".join(f"{lang} {len(edition.pages[lang])}" for lang in LANGUAGES)
             for edition in released + [coming])
         drafts = sum(1 for t in coming.topics if coming.pages[FALLBACK][t][0]["draft"])
-        print(f"built {written} pages ({counts}) and {addresses} topic addresses into {out}; "
-              f"latest is {latest.version}; {drafts} of {len(coming.topics)} English pages of "
-              f"{coming.version} are drafts")
+        outs = f"{len(links)} outward link" + ("" if len(links) == 1 else "s")
+        print(f"built {written} pages ({counts}), {addresses} topic addresses and {outs} into "
+              f"{out}; latest is {latest.version}; {drafts} of {len(coming.topics)} English pages "
+              f"of {coming.version} are drafts")
 
 
 if __name__ == "__main__":
