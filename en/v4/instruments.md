@@ -23,12 +23,12 @@ This starts from a snare score in the `Standard` layout.
 3. In the tenor's row, choose its stave: `One line` or `Five lines`. Choose now. Once the tenor has notes its stave cannot be changed.
 4. Choose `Add Instrument` again. The third row is set to `Bass`.
 5. Type the name you want for each instrument, then choose `OK`.
-6. Right-click in the music and choose `Staff Line` ▸ `Instruments` ▸ `Whole Tune` ▸ `Tenor`.
-7. Do the same for `Bass`. The menu is now called `System`, because the line you click holds two instruments.
 
-Steps 6 and 7 are needed because the table only says which instruments the score has. The `Instruments` menu puts one on the lines. Every system of the tune now has three lines, the new ones empty and ready to write on.
+Every system of the score now has three lines, the new ones empty and ready to write on. Declaring an instrument in the table writes it on every system, so there is nothing else to do; one `Undo` takes the whole change back.
 
-![Score Properties, Notation pane: three instruments listed, with Add Instrument and Show names below](images/v4/score-properties-instruments.png){: width="810" }
+Until 4.0.1 the table only said which instruments a score had, and each line then had to be ticked by hand on its own `Instruments` menu. That second pass has gone, and with it the `Whole Tune` items that made it bearable.
+
+![Score Properties, Notation pane: three instrument rows, each with its On every system box ticked, and Add Instrument and Show names below](images/v4/score-properties-instruments.png){: width="810" }
 
 ### For every new score
 
@@ -44,6 +44,7 @@ Each row is one instrument. The order of the rows is the order the lines are dra
 | Name | What the instrument is called on the page and in the menus. A new row is named for its type in small letters, so type it as you want it printed. |
 | Stave | `One line` or `Five lines`. Tenor rows only. |
 | `Hands` | Bass rows only. See *The bass without hands* below. |
+| `On every system` | Whether every system of the score is written for this instrument. See *Which systems an instrument is on* below. |
 | Clef | `None`, `Unpitched`, `Treble` or `Bass`. A new tenor or bass starts in the bass clef, a snare in the unpitched clef. |
 | ▲ and ▼ | Move the instrument up or down the system. |
 | − | Removes the instrument. In `Score Properties…` this also removes everything written for it. |
@@ -73,11 +74,26 @@ A 1st or 2nd time bracket, and words written on a barline or over a bar, are dra
 
 ![A system of snare, tenor on five lines and bass: bracket and names at the left, barlines joined through the gaps](images/v4/instruments-system.png){: width="819" }
 
-### Leaving an instrument off a line
+### Which systems an instrument is on
 
-Not every system needs every instrument. Right-click a system and choose `System` ▸ `Instruments`, then untick an instrument to take its line off that system. The items under `Whole Tune` do the same for every system of the tune. Taking a line off removes what was written on it; `Undo` puts it back. A system always keeps at least one line.
+Not every system needs every instrument. There are two places to say so, and which you use depends on how much of the score you mean.
+
+**The whole score: the `On every system` box** in the instrument table. It is ticked when every system is written for that instrument, and it is read from the music each time you open `Score Properties…` — nothing is stored, so the box always says what the score is actually like.
+
+- **Tick it** and the instrument is written on every system.
+- **Clear it** and the instrument comes off every system. It stays in the table, ready to be put back wherever you want it.
+
+**One system: its own `Instruments` menu.** Right-click a system and choose `System` ▸ `Instruments`, then tick or untick an instrument to put it on that system or take it off it.
+
+**So an instrument on one system only** is both of those in turn: clear the box in the table, choose `OK`, then tick that instrument on the system you want. The box will show cleared from then on, because not every system has it.
+
+Taking a line off removes what was written on it. You are told how many bars would go and offered `Hide Instead`, which keeps the music and only takes the lines out of view; `Undo` puts a removal back. A system always keeps at least one line, so a system written for nothing else keeps its instrument whatever the box says.
+
+The box is greyed while a score has one instrument: its one line has nowhere else to be.
 
 A line or a part that you insert is given the same instruments as the one beside it.
+
+With `Show names` set to `First system of a tune`, a system whose instruments are not those of the system before it is named as well. So taking an instrument off the first system of a tune usually means the second system is named too — that is the one place a reader could not otherwise tell which line is which.
 
 Right-click menus cannot be pictured here.
 

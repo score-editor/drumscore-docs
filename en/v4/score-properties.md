@@ -48,12 +48,12 @@ In the Community Edition every row of this pane is shown but cannot be changed.
 | `General Layout` | `DrumScoreEditor` or `Standard`. Shown only: it is fixed when the score is made. See [Starting a Score](topic:new-score). |
 | `Bars per line` | How many bars a line gets when a part is added later. It does not re-rule lines already there. |
 | `Inline time signature` | Shown only: fixed when the score is made. |
-| The instrument rows | One row for each instrument: type, name, stave, `Hands`, clef, and buttons to move or remove it. See [Instruments and Staves](topic:instruments). |
-| `Add Instrument` | Adds a row. `Standard` layout only. |
+| The instrument rows | One row for each instrument: type, name, stave, `Hands`, `On every system`, clef, and buttons to move or remove it. See [Instruments and Staves](topic:instruments). |
+| `Add Instrument` | Adds a row, and on `OK` writes that instrument on every system of the score. `Standard` layout only. |
 | `Show names` | Writes instrument names at the left of the lines: `Off`, `First system of a tune` or `Every system`. |
 | `Clef on every line` | Draws the clef on every line, not only the first. `Standard` layout only, and only where an instrument has a clef. Always ticked when there is more than one instrument. |
 
-![Score Properties, Notation pane: three instruments listed, with Add Instrument and Show names below](images/v4/score-properties-instruments.png){: width="810" }
+![Score Properties, Notation pane: three instrument rows, each with its On every system box ticked, and Add Instrument and Show names below](images/v4/score-properties-instruments.png){: width="810" }
 
 ## Engraving pane
 
