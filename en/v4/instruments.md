@@ -51,7 +51,7 @@ Each row is one instrument. The order of the rows is the order the lines are dra
 
 What the table will not let you do:
 
-- **Add a second instrument outside the `Standard` layout.** `Add Instrument` is greyed, and says "More than one instrument is offered in the Standard layout.".
+- **Add a second instrument outside the `Standard` layout.** `Add Instrument` is greyed, and says "More than one instrument is only offered in the Standard layout.".
 - **Choose `Five lines` outside the `Standard` layout.**
 - **Change the stave of an instrument that has notes.** A note on one line and a note on five are written differently, and one is never turned into the other. A tenor on five lines that has notes keeps its type as well.
 - **Choose the clef of a tenor on five lines.** It is always the bass clef.
