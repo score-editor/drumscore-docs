@@ -73,4 +73,4 @@ This setting is its authors' own work. It is here to study and to learn the appl
 
 More examples are wanted, of every kind: marches, strathspeys, reels, jigs, hornpipes, slow airs, corps scores with tenor and bass, and anything that shows a good way of writing something down.
 
-If you have a score you would be happy to see on this page, say so on the [Drum Score Editor Discord server](https://discord.gg/2cJuZMACS), or write to [alan@drumscore.scot](mailto:alan@drumscore.scot). Only offer a score that is yours to share.
+If you have a score you would be happy to see on this page, say so on the [Drum Score Editor Discord server](https://support.drumscore.scot/docs/go/discord/), or write to [alan@drumscore.scot](mailto:alan@drumscore.scot). Only offer a score that is yours to share.
