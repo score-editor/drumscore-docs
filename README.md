@@ -59,10 +59,10 @@ which they are.
   Help in the application opens the pages for the version that is running. Version 4.0.0 was made
   before this and asks for `go/v4/`, which is pinned to the 4.0.0 pages for good.
 
-To release the guide with the software, say for 4.0.1:
+To release the guide with the software, say for 4.1.0:
 
-1. `git push origin main:release/4.0.1`
-2. In `versions.json` on `main`, add `{"version": "4.0.1", "branch": "release/4.0.1"}` to the end
+1. `git push origin main:release/4.1.0`
+2. In `versions.json` on `main`, add `{"version": "4.1.0", "branch": "release/4.1.0"}` to the end
    of `released` and set `next` to the version after it.
 3. Build with `--release` and publish.
 

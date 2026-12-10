@@ -26,7 +26,7 @@ This starts from a snare score in the `Standard` layout.
 
 Every system of the score now has three lines, the new ones empty and ready to write on. Declaring an instrument in the table writes it on every system, so there is nothing else to do; one `Undo` takes the whole change back.
 
-Until 4.0.1 the table only said which instruments a score had, and each line then had to be ticked by hand on its own `Instruments` menu. That second pass has gone, and with it the `Whole Tune` items that made it bearable.
+Until 4.1.0 the table only said which instruments a score had, and each line then had to be ticked by hand on its own `Instruments` menu. That second pass has gone, and with it the `Whole Tune` items that made it bearable.
 
 ![Score Properties, Notation pane: three instrument rows, each with its On every system box ticked, and Add Instrument and Show names below](images/v4/score-properties-instruments.png){: width="810" }
 
