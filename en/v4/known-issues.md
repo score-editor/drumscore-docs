@@ -22,4 +22,4 @@ To see which version you have, open the About box. On Windows and Linux choose `
 - Or make the score in the Standard layout. There `Part` ▸ `Anacrusis` adds a short bar after the opening barline, and notes go into it. See [Layout and Spacing](topic:layout).
 - For a score that already has music in it, there is no way round this in 4.0.0. The general layout is fixed once a score is made.
 
-**Fixed in.** Version 4.0.1.
+**Fixed in.** Version 4.1.0.

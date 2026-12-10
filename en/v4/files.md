@@ -121,7 +121,7 @@ If you built a multi-page score to stand in for several tunes, or you are unsure
 
 ### There is no copy for 3.6
 
-Version 4 cannot write a file that 3.6 can open. Version 4.0.0 offered `File` ▸ `Export` ▸ `Export for Drum Score Editor 3…`, which wrote a separate, lossy copy; it was taken out in 4.0.1, because version 4 has replaced 3.6 on every platform.
+Version 4 cannot write a file that 3.6 can open. Version 4.0.0 offered `File` ▸ `Export` ▸ `Export for Drum Score Editor 3…`, which wrote a separate, lossy copy; it was taken out in 4.1.0, because version 4 has replaced 3.6 on every platform.
 
 So keep a copy of the original file before version 4 saves over a score you may need in 3.6 again. To send the music itself to other software, use `Export as MusicXML…`; to send a page to somebody, use `Export as PDF…`. See [Printing and Export](topic:export).
 
