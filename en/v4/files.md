@@ -101,7 +101,7 @@ A read-only score has a padlock on its tab, and the status bar says `Read-only`.
 A score opens read-only for one of two reasons:
 
 - **It is an older multi-page score that has been brought up to date.** See the next section.
-- **It was saved by a newer release of version 4 than the one you have.** The status bar says `Written by a newer version`. Saving over it would drop whatever the newer release added, so update the application instead if you can. A score saved by 4.2 opens this way in 4.1.
+- **It was saved by a newer release of version 4 than the one you have.** The status bar says `Written by a newer version`. Saving over it would drop whatever the newer release added, so update the application instead if you can.
 
 ## Scores from 3.6 and earlier
 
@@ -143,7 +143,7 @@ For writing MusicXML, see [Printing and Export](topic:export).
 
 Send the `.ds` file. Three things to check first:
 
-- **Their version.** A score saved by version 4 needs version 4 to open it. Saved by 4.2, it opens read-only in 4.1.
+- **Their version.** A score saved by version 4 needs version 4 to open it.
 - **Pictures.** If you keep pictures in your library and not in the score, the file alone arrives without them. Send a copy made with `File` ▸ `Export` ▸ `Export as Portable .ds…` instead. See [Printing and Export](topic:export).
 - **Their edition.** The Community Edition does not open a score with more than one tune, more than one instrument on a system, or a tenor on a five-line stave. See [Licensing](topic:licensing).
 
