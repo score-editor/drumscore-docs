@@ -1,7 +1,7 @@
 ---
 title: Layout and Spacing
 topic: layout
-summary: Spacing notes along a line with Beautify, nudge and squeeze, then line heights, the page, and how the music runs from page to page.
+summary: Spacing notes along a line with Beautify, nudge and squeeze, then bars, parts and navigation marks, line heights, the page, and how the music runs from page to page.
 ---
 
 This page is about where things sit: notes along a line, lines down the page, and music from one page to the next. Most of it is done for you.
@@ -21,12 +21,23 @@ Beautify needs the Studio Edition. So do the `Measure` and `Part` submenus of th
 
 Beautify lays out every note where an engraver would put it. It always works on the whole score, every tune and every page, and it is one step to undo. There is no Beautify for one bar, one line or a selection.
 
-A note typed straight after `Tab` or `Space` lands with its stem on the barline. Beautify moves it clear.
+Beautify keeps a bar's notes inside the bar. Where a bar holds more notes than its time signature allows, the extra ones are stacked just before its closing barline. Take notes out, or correct their lengths, and Beautify again.
 
 Beautify leaves two things alone:
 
 - **Locked bars.** The status bar says how many, such as `Beautified. 1 locked bar was left alone`, and a padlock shows over each for a few seconds.
-- **The barlines**, unless `Allow barlines to move` is ticked.
+- **The barlines**, unless `Allow barlines to move` is ticked. See the next section.
+
+### When barlines may move
+
+With `Allow barlines to move` ticked, Beautify shares each line among its bars. The line's first and last barlines stay where they are. Two kinds of bar keep the width they have:
+
+- **A locked bar.** It may still move along the line as the bars before it change.
+- **An empty pickup** (anacrusis).
+
+The other bars share the rest of the line. A pickup with notes in it is sized by its notes, by the same rule as any other bar. Any other empty bar is given the room of a full bar, so that there is space to write in it.
+
+![A four-bar line in 4/4 opening with a narrow empty pickup, as made by New Score and after Beautify: the pickup is the same width in both](images/v4/empty-pickup.png){: width="823" }
 
 ### Lock a bar
 
@@ -43,7 +54,7 @@ These are under `Spacing` in the `Engraving` pane of `File` ▸ `Score Propertie
 | Setting | What it does |
 |---|---|
 | `Spacing policy` | How a bar shares its width among its notes. See the next table. |
-| `Allow barlines to move` | Beautify places the barlines as well as the notes, so that a note gets the same room wherever it falls on the line. It replaces barlines you have placed by hand. Studio Edition. |
+| `Allow barlines to move` | Beautify places the barlines as well as the notes, so that a note gets the same room wherever it falls on the line. It replaces barlines you have placed by hand. See *When barlines may move* above. Studio Edition. |
 | `Beautify tuplets as they are made` | Making a tuplet re-spaces its bar. See [Rudiments, Rolls and Tuplets](topic:rudiments). |
 | `Proportional spacing` | Where the caret goes after each note you type. See [Entering Notes](topic:entering-notes). |
 
@@ -66,7 +77,9 @@ Changing the policy does not re-space what is already written. The next Beautify
 
 **Nudge a barline.** Tick `Edit` ▸ `Select Bar Lines`, select the barline and nudge it the same way. A note the barline passes then belongs to the bar on the other side. A barline cannot pass another barline.
 
-**Squeeze.** Select three or more notes on one line. The status bar says `Drag either end of the selection to space these notes.` Drag one end: the other end stays put and the notes between keep their proportions. From the keyboard, `Cmd+Right` on a Mac, or `Ctrl+Right` on Windows and Linux, spaces the run out to the right. `Cmd+Left` or `Ctrl+Left` draws it in. If two notes would collide, nothing moves.
+**Squeeze.** Select three or more notes on one line. The status bar says `Drag either end of the selection to space these notes.` Drag one end: the other end stays put and the notes between keep their proportions. From the keyboard, `Cmd+Right` on a Mac, or `Ctrl+Right` on Windows and Linux, spaces the run out to the right. `Cmd+Left` or `Ctrl+Left` draws it in.
+
+The notes cannot be squeezed into each other or out of the line's bars. Drag further than the run can go and it goes as far as it can. A key press that would take it too far moves nothing.
 
 ![Six selected semiquavers as typed, and spaced out by dragging the right-hand end of the selection](images/v4/squeeze-a-run.png){: width="892" }
 
@@ -84,7 +97,7 @@ There is no setting for how far a line is set in from the margin. A line is inde
 | `Redistribute Staff Content` | Spaces the line's bars evenly. Their notes move with them. Studio Edition. |
 | `Fill Line to the Margin` | Ticked, the line runs to the margin and edits re-space its bars. Unticked, it ends where its music ends and its bars stay where you put them. Studio Edition. |
 
-`Measure` has `Insert Measure Before`, `Insert Measure After` and `Delete Measure`. `Bars per line`, in the `Notation` pane, is the number a newly added part is ruled with.
+`Measure` has `Insert Measure Before`, `Insert Measure After` and `Delete Measure`. `Navigation Mark` puts a segno, a coda or a D.C. or D.S. on the bar. See *Navigation marks* below. `Bars per line`, in the `Notation` pane, is the number a newly added part is ruled with.
 
 `Part` acts on the whole part, whichever of its lines you clicked. It adds and deletes parts, adds a line to the end of the part or deletes its last one, and has four ticks:
 
@@ -94,6 +107,56 @@ There is no setting for how far a line is set in from the margin. A line is inde
 | `Repeated` | Switches the part between written once with repeat barlines and written out in full. |
 | `2nd Time Staff Line` | Adds or removes a line for the second time through. |
 | `Volta` | Adds or removes 1st and 2nd time endings at the end of the part. |
+
+## Navigation marks
+
+A bar can carry a segno, a coda, or one of the written instructions that send a player to them. They are part of the Studio Edition.
+
+1. Right-click in the bar.
+2. Choose `Measure` ▸ `Navigation Mark`, then the mark.
+
+A mark is ticked in the menu while the bar has it. Choose it again to take it off. A bar can carry several different marks, but only one of each kind.
+
+| `Navigation Mark` ▸ | What is drawn | Where on the bar |
+|---|---|---|
+| `Segno` | The segno sign | The start |
+| `Coda` | The coda sign | The start |
+| `To Coda` | To Coda | The end |
+| `Fine` | Fine | The end |
+| `D.C. (Da Capo)` | D.C. | The end |
+| `D.S. (Dal Segno)` | D.S. | The end |
+| `D.C. al Fine` | D.C. al Fine | The end |
+| `D.S. al Fine` | D.S. al Fine | The end |
+| `D.C. al Coda` | D.C. al Coda | The end |
+| `D.S. al Coda` | D.S. al Coda | The end |
+
+The marks are drawn above the line, the words in bold italic. The words are the conventional ones: they are the same whatever language the application is in, and cannot be retyped. On a system of several instruments a mark belongs to the whole system and is drawn once, above the top line.
+
+With several bars selected, right-click the selection and choose `Navigation Mark`. A sign goes on the first bar and an instruction on the last.
+
+![Three lines of a tune: a segno in the first, To Coda and D.S. al Coda in the second, and the coda sign at the start of the third](images/v4/navigation-marks.png){: width="823" }
+
+<!-- screenshot: the right-click menu open on a bar at Measure ▸ Navigation Mark, showing all ten items with one ticked (the native menu has to be captured by hand) -->
+
+### How they are played
+
+Quick Play follows the marks within each tune. It plays the tune as written, repeats included, until it reaches the bar with the D.C. or D.S. for the last time. Then:
+
+- **D.C.** goes back to the first bar of the tune, and **D.S.** to the segno. A pickup there is played again only if it completes the bar the player has come from.
+- From there each part is played once, with its 2nd time ending and not its 1st.
+- **al Fine** stops at the `Fine`. **al Coda** leaves at the `To Coda`, goes to the coda sign and plays from there to the end of the tune. A D.C. or D.S. by itself plays on to the end of the tune.
+- From the coda sign on, repeats are played as written. If the sign is in the middle of a part, the rest of that part is played once.
+
+In a tune with no D.C. or D.S. the other marks are drawn but change nothing in the playing.
+
+If the marks do not make sense together, Quick Play does not play the score. The status bar names the part, line and bar, and gives the reason, such as `this says D.S., but there is no segno in the tune to go back to`. In a tune with a D.C. or D.S. these are refused:
+
+- a D.S. with no segno;
+- an al Fine with no `Fine`;
+- an al Coda with no `To Coda` or no coda sign, or with the coda sign before the `To Coda`;
+- a second segno, coda sign, `To Coda` or `Fine`, or a second D.C. or D.S.
+
+The Community Edition draws the marks in a score that has them, but cannot add or remove one.
 
 ## Line heights
 

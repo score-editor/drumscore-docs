@@ -40,33 +40,39 @@ A new score in the Community Edition starts from fixed values and keeps to one p
 
 **Three kinds of score it does not open.** A score with more than one tune, a score with more than one instrument on a system, and a score with a tenor on a five-line stave. The application tells you which of these the score has. The file is left unchanged.
 
+A score for a drum kit by itself does open, and is drawn with the built-in shapes. So does a score with segno, coda, D.C. or D.S. marks. Making a kit score, and adding or removing the marks, need the Studio Edition.
+
 ## What the Studio Edition adds
 
 | Area | With a licence | See |
 |---|---|---|
 | Writing music | `Marcato`, `Tenuto`, `Staccato` and `Fermata` on a note, and the `Dynamic` submenu | [Rudiments, Rolls and Tuplets](topic:rudiments) |
 | | Automatic beaming, and `Beams at subdivision of beat` | [Entering Notes](topic:entering-notes) |
+| | `Beams at subdivision of beat` for one tune, in a score of several | [Score Properties](topic:score-properties) |
 | | `Ruffs before the barline` | [Rudiments, Rolls and Tuplets](topic:rudiments) |
 | | The `Rudiments` panel and rudiment libraries | [Rudiments, Rolls and Tuplets](topic:rudiments) |
 | | `View` ▸ `Markup`, to hide dynamics, highlight marks and unison marks without removing them | [Rudiments, Rolls and Tuplets](topic:rudiments) |
 | | The Bar Audit, which marks a bar that holds too much or too little | [Entering Notes](topic:entering-notes) |
 | Layout and spacing | `Score` ▸ `Beautify`, with `Allow barlines to move` and `Beautify tuplets as they are made` | [Layout and Spacing](topic:layout) |
 | | The `Measure` and `Part` submenus of the right-click menu: inserting and deleting bars and parts, a bar's own time signature and barlines, the anacrusis, repeats, 2nd time lines and voltas | [Layout and Spacing](topic:layout) |
+| | `Measure` ▸ `Navigation Mark`: the segno, the coda, `To Coda`, `Fine`, D.C. and D.S. | [Layout and Spacing](topic:layout) |
 | | `Lock Against Beautify`, and `View` ▸ `Bar Locks` | [Layout and Spacing](topic:layout) |
 | | `Clone This Staff Line`, `Redistribute Staff Content` and `Fill Line to the Margin` | [Layout and Spacing](topic:layout) |
 | | `Line heights` and `Space between instruments` | [Layout and Spacing](topic:layout) |
 | | A score that runs on to further pages by itself | [Layout and Spacing](topic:layout) |
-| | Changing the `Notation` pane of a score, such as `Bars per line` and `Clef on every line` | [Score Properties](topic:score-properties) |
+| | Changing the `Notation` pane of a score, such as `Bars per line` and `Clef on every line`. `Line up bar lines down the page` can be changed in either edition | [Score Properties](topic:score-properties) |
 | Tunes | Several tunes in one score: adding, removing and reordering tunes in `Score Properties…` under `Tunes` | [Score Properties](topic:score-properties) |
 | Instruments | Several instruments on one system: `Add Instrument`, `Staff Line` ▸ `Instruments`, `Show names`, `Join Barlines` and `View` ▸ `Instruments` | [Instruments and Staves](topic:instruments) |
 | | The tenor on five lines | [Instruments and Staves](topic:instruments) |
+| | Making a score for a `Drum Kit`, or adding one to a score | [Instruments and Staves](topic:instruments) |
+| | The `Instrument` row of a new score, to start it for a tenor, a bass or a drum kit | [Starting a Score](topic:new-score) |
 | | `Pens and pitches`: a highlight pen that stands for a note | [Instruments and Staves](topic:instruments) |
 | Text, headers and pictures | Arranging a header or footer on the page, with `Add Text` and `Add Image` | [Text and Headers](topic:text-and-headers) |
 | | Pictures, shown and printed | [Text and Headers](topic:text-and-headers) |
 | | A watermark of your own, or none, in place of the `Drumscore.scot Community Edition` mark | [Text and Headers](topic:text-and-headers) |
 | | Numbering: `Pages`, `Lines` and `Parts` | [Text and Headers](topic:text-and-headers) |
 | | The unison bracket, the u inside it, and the weight of the unison colour | [Rudiments, Rolls and Tuplets](topic:rudiments) |
-| Settings | Every section of `Settings` after `Licence`: `Appearance`, `Files`, `Libraries`, `Recording`, `Privacy` and `New Score Defaults` | [Settings](topic:settings) |
+| Settings | The `Appearance`, `Files`, `Libraries`, `Recording` and `New Score Defaults` sections of `Settings`. `Licence` and `Privacy` are in both editions | [Settings](topic:settings) |
 | | Music fonts, and the `Music Font` pane | [Settings](topic:settings) |
 | | A new score that starts from your own defaults | [Starting a Score](topic:new-score) |
 | Printing and export | The `File` ▸ `Export` menu: PDF, JPG, SVG, PNG, MusicXML and portable .ds | [Printing and Export](topic:export) |

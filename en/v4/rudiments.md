@@ -36,6 +36,8 @@ To write a Swiss ruff that stands by itself, with no main note, press `I` for th
 
 ![A flam, a drag, an open drag, a Swiss ruff and a ruff](images/v4/grace-notes.png){: width="495" }
 
+On a drum kit's line only the flam and the drag can be written. See *On a drum kit's line* below.
+
 ### Ruffs before the barline
 
 A Swiss ruff or a ruff on the first note of a bar can be drawn before the barline, leading into the bar, with its note-head on the beat. Tick `Ruffs before the barline` in the `Engraving` pane. It only happens where the bar before leaves room. Nothing is moved to make space. This setting needs the Studio Edition.
@@ -75,6 +77,8 @@ Two settings change how rolls are drawn:
 The dot and cut keys work on pairs. Select an even number of notes and press `.`: the first note of each pair is dotted and the second is halved, so two quavers become a dotted quaver and a semiquaver. Press `-` for the other way round: a semiquaver and a dotted quaver. The bar still adds up. Press the key again to put the pair back.
 
 With an odd number selected, or a rest among them, `.` dots each one and `-` halves each one.
+
+On a keyboard where a full stop is typed with `Shift`, such as a French AZERTY one, that key puts on a dot. For a double dot, use the right-click menu.
 
 A dot can go on a rest. A note or rest has a dot or a double dot, not both.
 
@@ -121,6 +125,8 @@ Select two or more notes and press `T`, use `Tie [t]` on the `Editing Toolbar`, 
 
 With one note selected, `T` ties that note to the end of its bar. `Group` ▸ `Tie To End Of Bar` does the same. `Group` ▸ `Tie From Start Of Line` draws a tie coming into the note instead.
 
+A tie or a hairpin can run from the last line of one page to the first line of the next. To take one off, select the note at either end and press its key, or choose the ticked item on the right-click menu. The whole of it goes.
+
 ## Tuplets
 
 Select the notes and press the number.
@@ -135,6 +141,8 @@ Select the notes and press the number.
 - Press the same number again to take the tuplet off.
 - Press a different number over the same notes to change it. A 5 replaces a 3.
 - A tuplet cannot run across a line break.
+- A tie, a roll, a hairpin or a tuplet cannot join the notes of two instruments. The status bar says so if you try.
+- The first or last note of a tuplet cannot be dragged away from it to another line or page. A note from the middle can.
 
 ### A tuplet inside a tuplet
 
@@ -169,7 +177,7 @@ Unison is highlighted in colour unless the score says otherwise. The `Unison` pa
 
 There are ten pens at the right-hand end of the `Editing Toolbar`, each drawn in its own colour. Select notes or rests and click a pen. Click the same pen again to take the highlight off. A note is under one pen at a time, so another pen replaces the first.
 
-From the keyboard, hold `Shift` and press a digit: `Shift+0` is `Pen 1`, `Shift+1` is `Pen 2`, and so on to `Shift+9` for `Pen 10`.
+From the keyboard, hold `Shift` and press a digit: `Shift+0` is `Pen 1`, `Shift+1` is `Pen 2`, and so on to `Shift+9` for `Pen 10`. On a keyboard where the digits are typed with `Shift`, such as a French AZERTY one, `Shift` with 2 to 9 makes a tuplet instead. Use the pens on the toolbar.
 
 The pens' colours belong to the score. Change them in the `Highlighters` pane. `Continuous highlights` there joins a run of highlighted notes into one band.
 
@@ -204,6 +212,22 @@ Three more tenor marks are on the right-click menu. `Group` ▸ `Regimental Pian
 
 ![The note toolbox, Tenor tab: thirty flourish buttons](images/v4/note-toolbox-tenor.png){: width="168" }
 
+## On a drum kit's line
+
+A drum kit is not written with the hands and rudiments of a pipe band snare. Rolls, dots, accents, dynamics, ties, hairpins, tuplets, highlight pens, flams and drags go on a kit's notes as they do on any others. These do not:
+
+| Not written for a drum kit | What the status bar says |
+|---|---|
+| The open drag, the Swiss ruff and the ruff | `The open drag, the Swiss ruff and the ruff are not written for a drum kit.` |
+| A Swiss ruff by itself, from `I` or `Shift+I` | `A ghost note carries a Swiss ruff, which is not written for a drum kit.` |
+| Unison | `Unison is not written for a drum kit.` |
+| `Swap Hands` | `A drum kit's notes have no hand to swap.` |
+| Tenor flourishes | `Tenor flourishes are not written for a drum kit.` |
+
+While only a kit's notes are selected, the `Editing Toolbar` has no buttons for these, and the right-click menu leaves them out. `Stroke Count…` is off the menu too: a kit's roll is written with its slashes and no stroke count.
+
+See [Instruments and Staves](topic:instruments) for the kit's stave, and [Entering Notes](topic:entering-notes) for writing on it.
+
 ## Rudiment libraries
 
 A rudiment library holds phrases you use often. You drag a phrase from the library into a score rather than writing it again. Each library is a `.dsl` file.
@@ -233,6 +257,8 @@ In the panel, click a library's name to open it. One library is open at a time. 
 
 Drag the phrase from the panel onto a line of music. Once the pointer is over the music the phrase is shown as real notes, beamed and spaced with what is already there. Let go where you want it. One `Undo` takes it out again.
 
+A phrase is not shown over the other kind of staff line, and cannot be dropped there. A phrase from a five-line stave goes only on a five-line stave, and a phrase in drum notation only on a one-line staff.
+
 ### Save notes as a rudiment
 
 1. Select the run of notes in the score.
@@ -240,6 +266,8 @@ Drag the phrase from the panel onto a line of music. Once the pointer is over th
 3. Let go over the open library, at the place among its phrases where you want the new one.
 
 Holding the notes over a closed library's name for a moment opens it. The library file is saved straight away.
+
+Notes from a five-line stave keep their pitches in the library. Any saved before version 4.2 have lost theirs, so add them again. A selection that mixes notes of a five-line stave with notes of drum notation cannot be added, and the status bar says so.
 
 ### Tidy a library
 

@@ -94,21 +94,48 @@ Choose `Advanced options` to see the rest. The window keeps its size and scrolls
 | `Repeat dots on each part` | Ticked, each part is written once with repeat dots. Unticked, each part is written out in full, at twice the number of bars. A strathspey or reel is not doubled. |
 | `Bars per line` | How many bars go on each line. It starts at 4. |
 | `General layout` | `DrumScoreEditor` or `Standard`. In `DrumScoreEditor` the time signature sits in an area of its own, apart from the music, and there is no clef. |
-| `Clef` | `None`, `Unpitched`, `Treble` or `Bass`. `Standard` layout only. |
+| `Instrument` | What the score is written for. See *The instrument* below. Studio Edition only. |
+| `Clef` | `None`, `Unpitched`, `Treble` or `Bass`. `Standard` layout only. It follows `Instrument`, and cannot be changed for a tenor on five lines or a drum kit. |
 | `Clef on every line` | Draws the clef at the start of every line. `Standard` layout only, and not available when `Clef` is `None`. |
 | `Inline time signature` | Draws the time signature on the first line of music instead of in an area of its own. `Standard` layout only. |
 | `Header design` | Which of your saved header designs the score starts with. |
 | `Footer design` | Which of your saved footer designs the score starts with. |
 
-![Step 2 with Advanced options open: repeat dots, bars per line, general layout, clef, and header and footer design](images/v4/new-score-step-2-advanced.png){: width="532" }
+![Step 2 with Advanced options open: repeat dots, bars per line, general layout, instrument, clef, and header and footer design](images/v4/new-score-step-2-advanced.png){: width="532" }
 
 `Header design` and `Footer design` only appear once you have saved a design. A header design is saved for one layout, so the list changes with `General layout`, and the row disappears if you have none for that layout. Choose `Built-in` for the plain header or footer.
 
 To save a design, right-click the header or footer of a score you have arranged and choose `Save Header as Design` or `Save Footer as Design`. See [Text and Headers](topic:text-and-headers).
 
+### The instrument
+
+`Instrument` says what the first line of each system is written for. The choices depend on `General layout`:
+
+| Choice | Offered in | Clef it starts with |
+|---|---|---|
+| `Snare` | Both layouts | `Unpitched` |
+| `Tenor, one line` | Both layouts | `Bass` |
+| `Tenor, five lines` | `Standard` only | `Bass`, and it cannot be changed |
+| `Bass` | Both layouts | `Bass` |
+| `Drum Kit` | `Standard` only | `Unpitched`, and it cannot be changed |
+
+If you choose `Tenor, five lines` and then change `General layout` to `DrumScoreEditor`, the row shows `Tenor, one line`. A `Drum Kit` becomes a `Snare`. Change back to `Standard` and your choice returns.
+
+`Clef` follows the instrument. A clef you have picked yourself, such as `Treble` or `None`, is kept when you go between a snare, a tenor on one line and a bass. The clef is drawn in the `Standard` layout only.
+
+The row starts at the first instrument listed in `Settings` ▸ `New Score Defaults` ▸ `Notation`. If you list several there, a new score in the `Standard` layout is written for all of them, and this row changes the first one only. `Clef` is the first instrument's too, and every line has a clef whether or not `Clef on every line` is ticked. A score in the `DrumScoreEditor` layout is written for one instrument.
+
+Choose a tenor's stave now. Once the tenor has notes, it cannot go from one line to five or back. See [Instruments and Staves](topic:instruments).
+
+In the Community Edition there is no `Instrument` row, and a new score is written for a snare.
+
+![Step 2 with Drum Kit chosen as the instrument: the clef is Unpitched and greyed](images/v4/new-score-instrument-kit.png){: width="532" }
+
+<!-- screenshot: the Instrument pop-up open in step 2 with General layout set to Standard, listing Snare; Tenor, one line; Tenor, five lines; Bass; Drum Kit (an open pop-up has to be captured by hand) -->
+
 ## Where the starting values come from
 
-In the Studio Edition, the window opens with your own defaults. `Author`, `Band`, `Orientation`, the anacrusis, `Repeat dots on each part`, `General layout`, `Clef`, `Clef on every line` and `Inline time signature` all start as `New Score Defaults` in [Settings](topic:settings) has them. `Save generated score` starts ticked if you have ticked `Prefer saving scores on creation` in `Settings` ▸ `Files`. What you choose in the window is used for this score only. It does not change your defaults.
+In the Studio Edition, the window opens with your own defaults. `Author`, `Band`, `Orientation`, the anacrusis, `Repeat dots on each part`, `General layout`, `Instrument`, `Clef`, `Clef on every line` and `Inline time signature` all start as `New Score Defaults` in [Settings](topic:settings) has them. `Save generated score` starts ticked if you have ticked `Prefer saving scores on creation` in `Settings` ▸ `Files`. What you choose in the window is used for this score only. It does not change your defaults.
 
 In the Community Edition, the window opens with fixed starting values, and `Author` and `Band` start empty.
 

@@ -119,7 +119,7 @@ To remove a tag, select its note or barline and press `Ctrl+T` again. `Text Tag`
 
 ## Pictures
 
-`Add Image` takes a PNG, JPEG, GIF or BMP file. The picture is fitted to the header where you right-clicked, and you can then drag and resize it like any other piece.
+`Add Image` takes a PNG, JPEG, GIF or BMP file. The picture appears where you right-clicked, at a size that suits the tune header, and you can then drag and resize it like any other piece.
 
 A picture is normally saved inside the score file. If you tick `Keep score images in the library, not inside the score file`, in `Settings` ▸ `Libraries` ▸ `Images`, a score refers to its pictures in your library folder instead. The file is smaller, but it opens without its pictures on a computer that does not have them. To send such a score to somebody, use `File` ▸ `Export` ▸ `Export as Portable .ds…`, which puts the pictures back in. That command is shown only while the box is ticked. The folder itself is set in `Settings` ▸ `Libraries` ▸ `Location`.
 
@@ -175,6 +175,6 @@ In the Community Edition the header and footer show the built-in design, and the
 - arranging a header or footer, and `Add Text` and `Add Image`;
 - pictures, which are not shown or printed;
 - the `Watermark` pane. Every page instead carries a faint `Drumscore.scot Community Edition` mark;
-- `Settings` beyond the `Licence` pane, and so the libraries and `New Score Defaults`.
+- `Settings` beyond the `Licence` and `Privacy` sections, and so the libraries and `New Score Defaults`.
 
 See [Licensing](topic:licensing).

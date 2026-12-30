@@ -35,12 +35,14 @@ Print, PDF and the three picture formats draw the page the way the screen does, 
 - the selection and the caret;
 - the `Paper background`. `Parchment` and `Twill` are for the screen. Paper, PDFs and pictures are always white.
 
+A drum kit's stave, and segno, coda, D.C. and D.S. marks, are part of the music, so they are printed and exported as they are drawn.
+
 Two choices on the `View` menu do carry through:
 
 - **`View` ▸ `Markup`.** Dynamics, highlight marks or unison marks that you have hidden are left out. See [Rudiments, Rolls and Tuplets](topic:rudiments).
 - **`View` ▸ `Instruments`.** With some instruments hidden, you get the part on screen, flowed on to its own pages. This is how you print a snare part from a full score. See [Instruments and Staves](topic:instruments).
 
-MusicXML is different. It always writes the whole score, every instrument and every mark, whatever is hidden.
+MusicXML is different. It always writes every instrument, whatever is hidden, but it does not carry every mark. See *MusicXML* below.
 
 ## Paper
 
@@ -103,7 +105,10 @@ MusicXML is for other notation programs. It carries the music and not the look o
 - rolls, as tremolo strokes;
 - accents and the other articulations, dynamics and hairpins;
 - a part for each instrument, in the order of their lines, named as the score names them. See [Instruments and Staves](topic:instruments);
-- a tenor on a five-line stave at the pitches written, chords included.
+- a tenor on a five-line stave at the pitches written, chords included;
+- a drum kit as a percussion part on five lines. Each piece is named as an instrument of its own, and each note is written where it sits on the stave, with its note-head and any open or closed hi-hat mark. The pitches you choose for a `Note` are not used for it.
+
+**What is not written:** segno, coda, `To Coda`, `Fine`, D.C. and D.S. marks, unison, highlight pens, tenor flourishes, piano brackets, `Both Strike`, `Shoulder Strike` and text tags. If the other program needs the segno or coda marks, add them there.
 
 **A score with more than one tune** is written as a folder: one file for each tune, numbered in order, such as "01 The Young MacGregor.musicxml", and one more file that lists them. The window then shows how many files were written.
 
@@ -132,6 +137,6 @@ See [Licensing](topic:licensing).
 
 ## Video, and bringing music in
 
-`File` ▸ `Studio…` opens the Studio, where you assemble your takes, set their levels and write a video. It is not covered on this page.
+`File` ▸ `Studio…` opens the Studio, where you assemble your takes, set their levels and write a video. It is not covered on this page, but for one thing. Drum Score Editor cannot yet write a drum kit's sound into a file. A kit line left synthesised is silent in the video, and the Studio tells you so. Record a take of it to include it.
 
 In the Studio Edition, `File` ▸ `Import` ▸ `Import MusicXML…` reads a MusicXML file into a new score. See [Files and Older Scores](topic:files).
