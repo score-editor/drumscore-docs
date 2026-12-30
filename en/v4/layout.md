@@ -37,7 +37,7 @@ With `Allow barlines to move` ticked, Beautify shares each line among its bars. 
 
 The other bars share the rest of the line. A pickup with notes in it is sized by its notes, by the same rule as any other bar. Any other empty bar is given the room of a full bar, so that there is space to write in it.
 
-<!-- screenshot: two copies of the same four-bar line in 4/4, Standard layout, each opening with a narrow empty pickup bar after the time signature. Above, as made by the New Score window; below, after Beautify with Allow barlines to move ticked. In both the pickup is the same narrow width and the four full bars share the rest of the line. Width about 820. -->
+![A four-bar line in 4/4 opening with a narrow empty pickup, as made by New Score and after Beautify: the pickup is the same width in both](images/v4/empty-pickup.png){: width="823" }
 
 ### Lock a bar
 
@@ -134,7 +134,9 @@ The marks are drawn above the line, the words in bold italic. The words are the 
 
 With several bars selected, right-click the selection and choose `Navigation Mark`. A sign goes on the first bar and an instruction on the last.
 
-<!-- screenshot: a short tune of two or three lines in a snare score, with a segno at the start of a bar in the first line, To Coda at the end of a later bar, D.S. al Coda at the end of the bar before the coda, and the coda sign at the start of the last section. The right-click menu is open on one bar at Measure ▸ Navigation Mark, showing all ten items with one ticked. Width about 890. -->
+![Three lines of a tune: a segno in the first, To Coda and D.S. al Coda in the second, and the coda sign at the start of the third](images/v4/navigation-marks.png){: width="823" }
+
+<!-- screenshot: the right-click menu open on a bar at Measure ▸ Navigation Mark, showing all ten items with one ticked (the native menu has to be captured by hand) -->
 
 ### How they are played
 

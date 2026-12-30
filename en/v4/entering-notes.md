@@ -267,7 +267,9 @@ A piece belongs to the note it is on, and a note can have several. Select one or
 
 Rest the pointer on a button to see its name.
 
-<!-- screenshot: the editing toolbar with two notes of a drum kit line selected, each with a hi-hat and a bass drum: the nine piece buttons in stave order with Hi-Hat and Bass Drum lit, then Cross or Plain Head, Open Hi-Hat and Closed Hi-Hat, and the selected notes on the page below -->
+![Two notes of a drum kit selected, each a hi-hat and a bass drum, and the editing toolbar with a button for each piece, the note-head and the open and closed hi-hat](images/v4/drum-kit-buttons.png){: width="900" }
+
+<!-- screenshot: the same picture with the Hi-Hat and Bass Drum buttons visibly lit. As painted on a Mac on 30 Dec 2026 they are selected but look no different from the others -->
 
 A note always keeps at least one piece. If a button would take the last one from any selected note, nothing changes and the status bar says "Not taken off: a note keeps at least one head, and it is the only one a selected note has.".
 

@@ -217,7 +217,9 @@ The list at the left holds the score's tunes in the order they are printed. Unde
 
 If you remove tunes until one is left, and that tune has a setting of its own, its setting becomes the score's. The music looks the same, and the setting is then in the `Engraving` pane.
 
-<!-- screenshot: Score Properties, Tunes section, in a score of three tunes with the second selected. The form is scrolled to show the Layout group: Start on a new page, Orientation, New parts with repeat dots, and Beams at subdivision of beat with its list open on Inherit score default, Single, Progressive and Continue. Width about 750. -->
+![Score Properties, Tunes section, with the second of three tunes selected and the Layout group showing, Beams at subdivision of beat last](images/v4/score-properties-tunes-layout.png){: width="748" }
+
+<!-- screenshot: the same form with the Beams at subdivision of beat list open on Inherit score default, Single, Progressive and Continue (an open pop-up has to be captured by hand) -->
 
 The whole `Tunes` section is greyed, with the reason shown at its top, in two cases:
 

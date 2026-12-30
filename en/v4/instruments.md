@@ -163,7 +163,7 @@ Pieces struck together share one stem. An open hi-hat has a small circle above i
 
 The bottom, second and middle lines belong to no piece. You can write a note there: it has a plain head, and the editor calls the place `Line 1`, `Line 2` or `Line 3`, counting up from the bottom.
 
-<!-- screenshot: one bar of a drum kit line in the Standard layout, close up: percussion clef, five-line stave, stems up. Closed hi-hat quavers throughout, bass drum on beats 1 and 3, snare on beats 2 and 4, the last hi-hat marked open with its circle above the beam, then a second bar with a crash on beat 1 and a run down high tom, mid tom and floor tom -->
+![Two bars of a drum kit: hi-hat quavers with bass drum and snare, the last hi-hat marked open, then a crash and a run down the high, mid and floor toms](images/v4/drum-kit.png){: width="832" }
 
 Writing the notes is described in [Entering Notes](topic:entering-notes), under *A drum kit*.
 

@@ -101,8 +101,7 @@ Choose `Advanced options` to see the rest. The window keeps its size and scrolls
 | `Header design` | Which of your saved header designs the score starts with. |
 | `Footer design` | Which of your saved footer designs the score starts with. |
 
-<!-- screenshot: retake of new-score-step-2-advanced.png for 4.2: step 2 with Advanced options open in the Studio Edition, General layout set to Standard, the new Instrument row under it showing Snare, then Clef showing Unpitched, and the header and footer design rows -->
-![Step 2 with Advanced options open: repeat dots, bars per line, general layout, clef, and header and footer design](images/v4/new-score-step-2-advanced.png){: width="532" }
+![Step 2 with Advanced options open: repeat dots, bars per line, general layout, instrument, clef, and header and footer design](images/v4/new-score-step-2-advanced.png){: width="532" }
 
 `Header design` and `Footer design` only appear once you have saved a design. A header design is saved for one layout, so the list changes with `General layout`, and the row disappears if you have none for that layout. Choose `Built-in` for the plain header or footer.
 
@@ -130,7 +129,9 @@ Choose a tenor's stave now. Once the tenor has notes, it cannot go from one line
 
 In the Community Edition there is no `Instrument` row, and a new score is written for a snare.
 
-<!-- screenshot: the Instrument pop-up open in step 2 with General layout set to Standard, listing Snare; Tenor, one line; Tenor, five lines; Bass; Drum Kit -->
+![Step 2 with Drum Kit chosen as the instrument: the clef is Unpitched and greyed](images/v4/new-score-instrument-kit.png){: width="532" }
+
+<!-- screenshot: the Instrument pop-up open in step 2 with General layout set to Standard, listing Snare; Tenor, one line; Tenor, five lines; Bass; Drum Kit (an open pop-up has to be captured by hand) -->
 
 ## Where the starting values come from
 

@@ -17,8 +17,11 @@ Version 4 opens the scores you wrote in 3.6, and it keeps the licence and settin
 - **Beautify leaves an empty pickup bar alone.** With `Allow barlines to move` ticked, Beautify used to make an empty pickup as wide as a full bar. It now keeps the width it has, and the other bars share the rest of the line. See [Layout and Spacing](topic:layout).
 - **Display scale and dark mode on Linux.** The window now follows the desktop's display scale, in-between settings such as 150% included, and `Actual Size` takes that scale into account. With `Appearance` set to `Follow system`, Drum Score Editor is light or dark as the desktop is. Both are read when it starts, so start it again after changing either on the desktop. See [Settings](topic:settings).
 
-<!-- screenshot: a drum kit score in the Standard layout on the five-line stave, a bar of hi-hat, snare and bass drum with its notes selected, the kit's piece buttons showing on the editing toolbar -->
-<!-- screenshot: a line of music with a segno at the start of one bar and D.S. al Fine at the end of the last, and the right-click menu open at Measure, Navigation Mark -->
+![A drum kit score with a bar of hi-hat, snare and bass drum selected, and the kit’s piece buttons on the editing toolbar](images/v4/drum-kit-selected.png){: width="900" }
+
+![A line of music with a segno at the start of the second bar and D.S. al Fine at the end of the last](images/v4/navigation-marks-line.png){: width="823" }
+
+<!-- screenshot: the right-click menu open at Measure, Navigation Mark, over a line of music with a segno and D.S. al Fine (the marks themselves are in navigation-marks-line.png; the native menu has to be captured by hand) -->
 
 ### Fixed in 4.2
 
