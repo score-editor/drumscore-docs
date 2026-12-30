@@ -25,7 +25,7 @@ If you would rather use the pointer, click the buttons in the note toolbox inste
 
 The caret is a thin upright bar with a short stroke across its top and bottom. It flashes while the score has the keyboard. If you cannot see it, click in the music.
 
-When a score opens, the caret is at the start of the first bar.
+When a score opens, the caret is at the start of the first bar, clear of the opening barline and any repeat dots.
 
 | To move the caret | Do this |
 |---|---|
@@ -88,6 +88,8 @@ You can also change one note's hand with the pointer. Click the note to select i
 
 A dot is added to a note that is already written. Select the note or rest and press `.`, or right-click it and choose `Note` ▸ `Dot`. Do the same again to take the dot off. `Shift+.` gives a double dot.
 
+On a keyboard where a full stop is typed with `Shift`, such as a French AZERTY one, that key gives the single dot. Use `Note` ▸ `Double Dot` on the right-click menu for a double dot.
+
 With an even number of notes selected, and no rests among them, the `.` key works on the notes in pairs. The first note of each pair takes the dot and the second is halved, so two quavers become a dotted quaver and a semiquaver, and the bar still adds up. The `-` key does the opposite: the second note takes the dot and the first is halved. The dot and cut buttons on the editing toolbar do the same as the two keys.
 
 ### Longer and shorter
@@ -102,7 +104,7 @@ After each note or rest the caret moves on by that note's share of the bar. A cr
 
 This is the `Proportional spacing` setting, in the `Engraving` pane of `File` ▸ `Score Properties…`. With it unticked, the caret moves only just past the note you drew, and you space the bar yourself.
 
-A note typed straight after `Tab` or `Space` lands with its stem on the barline. Beautify moves it clear.
+When the caret enters an empty bar, by `Tab`, by `Space` or because you have filled the bar before it, it stops clear of the barline and any repeat dots. A note typed there does not touch them.
 
 To even out the spacing of music that is already written, use Beautify. See [Layout and Spacing](topic:layout).
 
@@ -121,7 +123,7 @@ Selected notes are shown with a shaded band over them.
 | One note or rest | Click it |
 | A run of notes | Drag across them, or click at one end and `Shift`-click at the other |
 | One more note at a time | `Shift+Left` or `Shift+Right` |
-| Everything in the music area the caret is in | `Edit` ▸ `Select All`, or `Cmd+A` on a Mac, `Ctrl+A` on Windows and Linux |
+| Everything in the music area the caret is in, for the instrument the caret is on | `Edit` ▸ `Select All`, or `Cmd+A` on a Mac, `Ctrl+A` on Windows and Linux |
 | A whole bar | Double-click in it |
 | A whole part | Click a third time |
 | Nothing | `Esc`, or press an arrow key |
@@ -144,7 +146,14 @@ Note keys do not write while a bar or a part is selected. The first key press le
 
 ### Move
 
-Drag a selection to move it. You can drag it along its line, onto another line, or onto another instrument's line of the same system.
+Drag a selection to move it. You can drag it along its line, onto another line, onto another page, or onto another instrument's line of the same system.
+
+The whole selection moves or none of it does. If some of the notes cannot go where the pointer is, they all stay where they last fitted. Apart from a place with no bar to hold them, two things stop them:
+
+- **The other kind of staff line.** Notes from a one-line staff do not go onto a five-line stave, nor the other way round. See [Instruments and Staves](topic:instruments).
+- **Part of an irregular group.** The first or last note of a group cannot be dragged to another line without the rest. A note from the middle can.
+
+A tie or a hairpin stretches when one end of it is dragged to another line or page. A tie cannot join two instruments, so it is dropped if only one end goes to another instrument's line.
 
 To move a selection a very small distance, nudge it. Use the `Nudge left` and `Nudge right` buttons on the editing toolbar, or these keys:
 
@@ -168,7 +177,9 @@ The three commands are also on the `Edit` menu, on the standard toolbar and on t
 
 To paste somewhere other than the caret, right-click in the music at that place and choose `Paste`.
 
-If the line runs out before the pasted notes do, the status bar tells you how many did not fit. They are still on the clipboard.
+If the line runs out before the pasted notes do, the status bar tells you how many did not fit. They are still on the clipboard. An irregular group is pasted whole or not at all.
+
+The status bar also tells you when notes are not pasted because they are written for the other kind of staff line, one line or five. If you copied from several lines and there are not enough lines below the caret to take them, nothing is pasted, and it says that.
 
 To copy by dragging, hold `Option` on a Mac, or `Ctrl` on Windows and Linux, while you drag the selection. A copy is left behind.
 
@@ -224,6 +235,61 @@ When the caret is on a five-line stave it has a short mark across it at the pitc
 Right-clicking a selected note also offers `Add Pitch`, with a list of the pitches it does not have. Holding `Alt` (`Option` on a Mac) and clicking at a height on the stave adds a note-head there to the selected note, or removes the one that is there. A note always keeps at least one pitch.
 
 ![The caret on a tenor's five-line stave, and the toolbox showing notes, rests and the seven pitch buttons](images/v4/caret-on-a-tenor-stave.png){: width="900" }
+
+## A drum kit
+
+A drum kit is written on a five-line stave, where a note's height says which piece is struck. The pieces and their places are listed in [Instruments and Staves](topic:instruments), under *The drum kit*.
+
+When the caret is on a kit's line it has a short mark across it at the height the next note will take. The status bar names the piece there, such as `Snare` or `Hi-Hat`. The caret starts at the snare. The `Notes` tab of the toolbox offers the rhythm only: one column of notes and one of rests. The `Tenor` tab is not there.
+
+### Write a bar of kit
+
+This writes hi-hat quavers in 4/4 with a bass drum under the first.
+
+1. Put the caret at the start of an empty bar on the kit's line. `Tab` takes it to the next bar.
+2. Press `W` or `Q` until the status bar says `Hi-Hat`. `W` goes up the stave and `Q` goes down.
+3. Press `F` eight times. Eight quavers are written with cross note-heads. `Shift` makes no difference here.
+4. Click the first quaver to select it.
+5. Press `Q` until the status bar says `Bass Drum`.
+6. Press `E`. The bass drum is added to the note, on the same stem.
+
+Each note is drawn with the note-head of the piece at that height: a cross for the cymbals and the hi-hat foot, a plain head for the drums.
+
+### Change the pieces on a note
+
+A piece belongs to the note it is on, and a note can have several. Select one or more notes and the editing toolbar across the top shows the kit's buttons. They are there only while every selected note is on a kit's line. From left to right:
+
+| Button | What it does |
+|---|---|
+| `Crash`, `Hi-Hat`, `Ride`, `High Tom`, `Mid Tom`, `Snare`, `Floor Tom`, `Bass Drum`, `Hi-Hat Foot` | Adds the piece to every selected note that lacks it. If they all have it, takes it off them all. The button is lit when every selected note has the piece. |
+| `Cross or Plain Head` | Changes the head at the caret's height from a cross to a plain head, or back. It is greyed unless a selected note has a head at that height. |
+| `Open Hi-Hat`, `Closed Hi-Hat` | Marks the hi-hat open or closed. Choose the same one again to take the mark off. A note has one mark at a time. They are greyed unless a selected note has a hi-hat. |
+
+Rest the pointer on a button to see its name.
+
+<!-- screenshot: the editing toolbar with two notes of a drum kit line selected, each with a hi-hat and a bass drum: the nine piece buttons in stave order with Hi-Hat and Bass Drum lit, then Cross or Plain Head, Open Hi-Hat and Closed Hi-Hat, and the selected notes on the page below -->
+
+A note always keeps at least one piece. If a button would take the last one from any selected note, nothing changes and the status bar says "Not taken off: a note keeps at least one head, and it is the only one a selected note has.".
+
+An open or closed mark belongs to its hi-hat. Take the hi-hat off the note, or change its head to a plain one, and the mark goes too.
+
+### From the keyboard, the menu and the pointer
+
+| To | Do this |
+|---|---|
+| Set the height for the next note | Click at that height on the stave, or press `W` or `Q` |
+| Add or remove the piece at the caret's height | Select the note and press `E`, or hold `Alt` (`Option` on a Mac) and click at that height |
+| Change that head to a cross or back to plain | `Shift+E` |
+| Move the selected notes up or down a place | `Shift+W` or `Shift+Q`. With one note selected, you can also drag its note-head |
+| Choose a piece from a list | Right-click the selected notes and choose `Add Kit Piece` |
+| Take one piece out of several | Right-click its note-head and choose `Remove This Kit Piece` |
+| Mark a hi-hat | Right-click and tick `Open Hi-Hat` or `Closed Hi-Hat` |
+
+A head that you move is redrawn as the piece it lands on.
+
+`Add Kit Piece` lists every place on the stave that the notes do not all have. That includes `Line 1`, `Line 2` and `Line 3`, which belong to no piece. The status bar names them the same way.
+
+Rolls, dots, beams, irregular groups, accents, flams and drags are added to kit notes as to any others.
 
 ## The Bar Audit
 

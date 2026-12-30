@@ -1,12 +1,35 @@
 ---
 title: What’s New in Version 4
 topic: whats-new
-summary: What has changed for someone coming from version 3.6.
+summary: What version 4.2 adds, and what has changed for someone coming from version 3.6.
 ---
 
-Version 4 opens the scores you wrote in 3.6, and it keeps the licence and settings you already have. The window looks different, a good many commands have moved, and a score saved by version 4 can no longer be opened by 3.6. This page says what is new, where things have gone, and what to know before you save.
+Version 4 opens the scores you wrote in 3.6, and it keeps the licence and settings you already have. The window looks different, a good many commands have moved, and a score saved by version 4 can no longer be opened by 3.6. This page says what is new, where things have gone, and what to know before you save. If you already use version 4, the first section is the one for you.
 
 ![The version 4 window with a score open: toolbars along the top, rudiments at the left, the note toolbox at the right](images/v4/main-window.png){: width="900" }
+
+## New in version 4.2
+
+- **A new score for any drum.** The `Create New Score` window has an `Instrument` row under `Advanced options`. It offers `Snare`, `Tenor, one line`, `Tenor, five lines`, `Bass` and `Drum Kit`, and the clef follows your choice. The two on five lines are offered in the `Standard` general layout only. It needs the Studio Edition. See [Starting a Score](topic:new-score).
+- **The drum kit.** A score in the `Standard` general layout can be written for a drum kit, on a five-line stave. `W` and `Q` move the caret up and down the stave, and the status bar names the piece at that height. A note is drawn with the notehead of its piece, and `E` adds the piece at the caret's height to the selected notes, or takes it off. With a kit's notes selected, the editing toolbar has a button for each piece and for `Open Hi-Hat` and `Closed Hi-Hat`, and the right-click menu offers them too. Setting up a kit needs the Studio Edition. See [Instruments and Staves](topic:instruments) and [Entering Notes](topic:entering-notes).
+- **Segno, coda and the rest.** Right-click in a bar and choose `Measure` ▸ `Navigation Mark` to put a segno, a coda, `To Coda`, `Fine`, or a D.C. or D.S. on it. D.C. and D.S. can be plain, `al Fine` or `al Coda`. Choose the same item again to take the mark off. Playback follows the marks. If it cannot, because a D.S. has no segno to go back to for example, the status bar says where and why. Adding a mark needs the Studio Edition. See [Layout and Spacing](topic:layout).
+- **Beams for one tune.** In a score of several tunes, each tune can have its own `Beams at subdivision of beat`. It is in the `Tunes` section of `Score Properties…`: `Inherit score default`, `Single`, `Progressive` or `Continue`. It needs the Studio Edition. See [Score Properties](topic:score-properties).
+- **Beautify leaves an empty pickup bar alone.** With `Allow barlines to move` ticked, Beautify used to make an empty pickup as wide as a full bar. It now keeps the width it has, and the other bars share the rest of the line. See [Layout and Spacing](topic:layout).
+- **Display scale and dark mode on Linux.** The window now follows the desktop's display scale, in-between settings such as 150% included, and `Actual Size` takes that scale into account. With `Appearance` set to `Follow system`, Drum Score Editor is light or dark as the desktop is. Both are read when it starts, so start it again after changing either on the desktop. See [Settings](topic:settings).
+
+<!-- screenshot: a drum kit score in the Standard layout on the five-line stave, a bar of hi-hat, snare and bass drum with its notes selected, the kit's piece buttons showing on the editing toolbar -->
+<!-- screenshot: a line of music with a segno at the start of one bar and D.S. al Fine at the end of the last, and the right-click menu open at Measure, Navigation Mark -->
+
+### Fixed in 4.2
+
+- Notes dragged to another page, or on to another instrument's line, are no longer lost. If some of them cannot go there, none of them move.
+- An irregular group is pasted whole or not at all. Part of one could be left out.
+- `Select All` in a score with several instruments selects the music of the instrument the caret is on. It used to take every instrument's.
+- A tie or hairpin that runs from one page to the next can be taken off: select the note at either end and press its key. That used to add a second one.
+- Beautify keeps a bar's notes inside the bar, even when the bar holds more than its time signature allows.
+- A rudiment taken from a five-line stave keeps its pitches in the library. Any you saved before 4.2 have lost theirs, so add them again.
+- A take folder chosen in `Settings` ▸ `Recording` ▸ `Takes` is kept. It was lost if the box under it was already ticked.
+- On keyboards where a full stop or a digit is typed with `Shift`, such as AZERTY, the dot key dots a note and the digits 2 to 9 make an irregular group.
 
 ## New in version 4
 
@@ -15,7 +38,7 @@ Several of the items below need the Studio Edition, as the productivity features
 ### Scores and tunes
 
 - **Several tunes in one score.** `Score Properties…` now has two sections, `Score` and `Tunes`. In `Tunes` you add, remove and reorder the tunes in a score. Each tune has its own title, tune type, time signature, tempo and number of parts, and carries its own header where it begins. It needs the Studio Edition. See [Score Properties](topic:score-properties).
-- **A new score in two steps.** `New…` first asks `What kind of tune?`, with its time signature and tempo. The second step takes the title, author and band, and the layout. Repeats, bars per line, clef and the header and footer design are under `Advanced options`. See [Starting a Score](topic:new-score).
+- **A new score in two steps.** `New…` first asks `What kind of tune?`, with its time signature and tempo. The second step takes the title, author and band, and the layout. Repeats, bars per line, the instrument, clef and the header and footer design are under `Advanced options`. See [Starting a Score](topic:new-score).
 - **Headers and footers edited on the page.** Double-click a tune header or a page footer to arrange it. Right-click inside it for `Add Text` and `Add Image`. `Save Header as Design` and `Save Footer as Design` keep a layout for new scores. See [Text and Headers](topic:text-and-headers).
 - **Numbered parts.** In `Score Properties…`, under `Numbering`, tick `Parts`. Each part of a tune then carries its number, in a box, at the left of its first line. The count starts again at one for each tune. It needs the Studio Edition.
 - **Page margins and binding.** The `Page` pane sets margins as `Small`, `Medium`, `Large` or `Custom`, and can leave room for a binding on the left or top edge. See [Layout and Spacing](topic:layout).
@@ -26,7 +49,7 @@ Several of the items below need the Studio Edition, as the productivity features
 
 These are for scores made in the `Standard` general layout. A score keeps the general layout it was created with.
 
-- **Several instruments on one system.** In the `Notation` pane, `Add Instrument` adds a `Snare`, `Tenor` or `Bass` to the score. Every system of the score is then written for it, in a score you already have as well as in a new one. Each row's `On every system` box says whether that is still so, and clearing it takes the instrument off every system while leaving it in the table; a system's own `Instruments` menu puts one on that system alone. A bracket joins the lines of a system. `Show names` writes each instrument's name at the left, and `Join Barlines` runs the barlines through the gap between the lines. `View` ▸ `Instruments` hides or shows each instrument's lines.
+- **Several instruments on one system.** In the `Notation` pane, `Add Instrument` adds a `Snare`, `Tenor` or `Bass` to the score. Every system of the score is then written for it, in a score you already have as well as in a new one. Each row's `On every system` box says whether that is still so, and clearing it takes the instrument off every system while leaving it in the table; a system's own `Instruments` menu puts one on that system alone. A row with no notes yet can be changed to a `Drum Kit`. A bracket joins the lines of a system. `Show names` writes each instrument's name at the left, and `Join Barlines` runs the barlines through the gap between the lines. `View` ▸ `Instruments` hides or shows each instrument's lines.
 - **The tenor on five lines.** A tenor's `Stave` can be `One line` or `Five lines`. On five lines it is written in the bass clef, each note at its pitch. Choose before you write: once the instrument has notes, its stave cannot be changed.
 
 See [Instruments and Staves](topic:instruments).
@@ -37,7 +60,7 @@ See [Instruments and Staves](topic:instruments).
 
 - **Line heights.** `Line heights` in the `Engraving` pane decides how tall each staff line is drawn. `Legacy` is how your score has always been drawn. `Uniform` makes every line of a tune as tall as its tallest line needs. `Fit each line` makes each line as tall as its own marks need. Once a score leaves `Legacy` it cannot go back.
 - **Lock a bar against Beautify.** Right-click in a bar and choose `Measure` ▸ `Lock Against Beautify`. Beautify and other automatic spacing then leave that bar as you placed it. You can still edit it. `View` ▸ `Bar Locks` shows a padlock over each locked bar.
-- **Barlines that move.** With `Allow barlines to move` ticked in the `Engraving` pane, Beautify places the barlines as well as the notes. It replaces barlines you have placed by hand. It is offered only in the `Standard` layout with the `Traditional spacing` spacing policy.
+- **Barlines that move.** With `Allow barlines to move` ticked in the `Engraving` pane, Beautify places the barlines as well as the notes. It replaces barlines you have placed by hand. A locked bar and an empty pickup bar keep their width. It is offered only in the `Standard` layout with the `Traditional spacing` spacing policy.
 - **A tuplet inside a tuplet is drawn clear of the one around it.** 3.6 could write one, but drew both brackets on the same side of the notes. Version 4 draws the inner tuplet on the opposite side, so the two do not run into each other.
 - **Tuplet number size.** `Tuplet number size` in the `Engraving` pane draws the number over an irregular group `Large`, `Medium` or `Small`.
 - **Hide marks without removing them.** `View` ▸ `Markup` shows or hides `Dynamics`, `Highlight Marks` and `Unison Marks`. The marks stay in the score.

@@ -41,14 +41,15 @@ The panes are the same panes as `New Score Defaults`, for this score instead of 
 
 ## Notation pane
 
-In the Community Edition every row of this pane is shown but cannot be changed.
+In the Community Edition every row of this pane is shown, but only `Line up bar lines down the page` can be changed.
 
 | Setting | What it does |
 |---|---|
 | `General Layout` | `DrumScoreEditor` or `Standard`. Shown only: it is fixed when the score is made. See [Starting a Score](topic:new-score). |
 | `Bars per line` | How many bars a line gets when a part is added later. It does not re-rule lines already there. |
 | `Inline time signature` | Shown only: fixed when the score is made. |
-| The instrument rows | One row for each instrument: type, name, stave, `Hands`, `On every system`, clef, and buttons to move or remove it. See [Instruments and Staves](topic:instruments). |
+| `Line up bar lines down the page` | Places barlines at even steps along each line, so that they line up from one line to the next. Bars with double barlines and repeats come out smaller than the others. `DrumScoreEditor` layout only. |
+| The instrument rows | One row for each instrument: type, name, stave, `Hands`, `On every system`, clef, and buttons to move or remove it. `Drum Kit` is among the types only in the `Standard` layout, and not for an instrument that already has notes. See [Instruments and Staves](topic:instruments). |
 | `Add Instrument` | Adds a row, and on `OK` writes that instrument on every system of the score. `Standard` layout only. |
 | `Show names` | Writes instrument names at the left of the lines: `Off`, `First system of a tune` or `Every system`. |
 | `Clef on every line` | Draws the clef on every line, not only the first. `Standard` layout only, and only where an instrument has a clef. Always ticked when there is more than one instrument. |
@@ -62,7 +63,7 @@ In the Community Edition every row of this pane is shown but cannot be changed.
 | Setting | What it does |
 |---|---|
 | `Spacing policy` | How a bar shares its width among its notes. Changing it does not re-space what is written. The next Beautify does. |
-| `Allow barlines to move` | Beautify places the barlines as well as the notes. `Standard` layout with `Traditional spacing` only, otherwise greyed and unticked. Studio Edition. |
+| `Allow barlines to move` | Beautify places the barlines as well as the notes. An empty pickup bar keeps its width. `Standard` layout with `Traditional spacing` only, otherwise greyed and unticked. Studio Edition. |
 | `Beautify tuplets as they are made` | Making a tuplet re-spaces its bar. Greyed and unticked as the row above is. Studio Edition. |
 | `Proportional spacing` | Where the caret goes after each note you type. See [Entering Notes](topic:entering-notes). |
 | `Ruffs before the barline` | Draws a ruff on the first note of a bar before the barline, where there is room. Studio Edition. See [Rudiments, Rolls and Tuplets](topic:rudiments). |
@@ -88,7 +89,9 @@ In the Community Edition every row of this pane is shown but cannot be changed.
 | Setting | What it does |
 |---|---|
 | `Auto-join note tails as beams` | Beams the notes of a beat for you. Studio Edition. |
-| `Beams at subdivision of beat` | How many beams carry on across a subdivision of the beat. `Single` keeps one, `Progressive` one fewer, `Continue` all of them. Studio Edition. |
+| `Beams at subdivision of beat` | How many beams carry on across a subdivision of the beat. `Single` keeps one, `Progressive` one fewer, `Continue` all of them. It has an effect only while `Auto-join note tails as beams` is ticked. Studio Edition. |
+
+In a score of two or more tunes, a tune can have its own `Beams at subdivision of beat`. It is set under `Tunes`: see *Beams for one tune* below. Where a tune differs from the score, the text for this row in the `Engraving` pane says which, by its place in the list: `Tune 2 states its own.` or `Tunes 2, 3 state their own.` Changing the score's setting does not change those tunes.
 
 **Staff lines down the page.** See [Layout and Spacing](topic:layout).
 
@@ -195,10 +198,26 @@ The list at the left holds the score's tunes in the order they are printed. Unde
 | `Time signature` | The two numbers, `Irregular grouping`, and `Display using the common time symbol` or `Display using the cut time symbol`. See [Starting a Score](topic:new-score). Changing it changes the time signature drawn. It does not re-bar notes already written. |
 | `Beats per minute` | The tempo. |
 | `Number of parts` | How many parts to rule. Shown only for a tune you have just added, and it starts at 2. |
-| `Anacrusis` | Shown only: it is set when the tune is made. For a pickup bar on a part, see [Layout and Spacing](topic:layout). |
+| `Anacrusis` | The width of the tune's pickup bars, as a percentage of a line. Changing it resizes the tune's empty pickups. One with notes in it stays as wide as its notes, and none is added or removed. For a tune you have just added it is the pickup its parts are made with, and empty means none. To add or remove a pickup on a part, see [Layout and Spacing](topic:layout). |
 | `Start on a new page` | The tune begins a fresh page. |
 | `Orientation` | `Inherit score default`, `Portrait` or `Landscape`. A tune turned the other way from the page before it starts a new page. |
 | `New parts with repeat dots` | Parts added to this tune are written once, with repeat dots. |
+| `Beams at subdivision of beat` | This tune's own beams, or the score's. Shown only when the score has two or more tunes. Studio Edition. See below. |
+
+### Beams for one tune
+
+`Beams at subdivision of beat` in the form decides how many beams carry on across a subdivision of the beat, in this tune only.
+
+| Choice | What the tune does |
+|---|---|
+| `Inherit score default` | Follows the setting in the `Engraving` pane, and changes when that does. A tune starts with this. |
+| `Single` | Keeps one beam across the subdivision. |
+| `Progressive` | Keeps one beam fewer than the notes either side share. |
+| `Continue` | Keeps all the beams. |
+
+If you remove tunes until one is left, and that tune has a setting of its own, its setting becomes the score's. The music looks the same, and the setting is then in the `Engraving` pane.
+
+<!-- screenshot: Score Properties, Tunes section, in a score of three tunes with the second selected. The form is scrolled to show the Layout group: Start on a new page, Orientation, New parts with repeat dots, and Beams at subdivision of beat with its list open on Inherit score default, Single, Progressive and Continue. Width about 750. -->
 
 The whole `Tunes` section is greyed, with the reason shown at its top, in two cases:
 
@@ -214,7 +233,7 @@ Several tunes in one score needs the Studio Edition. In the Community Edition `+
 These are shown so that you can see how the score was made. Rest the pointer on one for the reason.
 
 - `General Layout` and `Inline time signature`, fixed when the score is made.
-- A tune's `Anacrusis`, and the number of parts in a tune that already exists. Parts are added and removed on the score itself.
+- The number of parts in a tune that already exists. Parts are added and removed on the score itself.
 - The stave of an instrument that has notes: `One line` or `Five lines`.
 - `Legacy` line heights, once the score has left them.
 

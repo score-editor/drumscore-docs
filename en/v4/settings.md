@@ -59,11 +59,21 @@ For the rest, see [Licensing](topic:licensing).
 | `Choose time signatures with` | `Pictures` are nine small symbols. `Drop-downs` name the two numbers in text, which a screen reader can read and the system can enlarge. `Follow the system` uses drop-downs on a Mac when one of the three settings above is on, and pictures otherwise. It says which it is using now. See [Starting a Score](topic:new-score). |
 | `Paper background` | The paper behind the music on screen: `White`, `Parchment` or `Twill`. |
 | `Use pure black ink` | Draws the notation in pure black, on screen, in print and in every export. Use it if your printer makes a poor job of the usual dark grey. |
-| `Appearance` | `Follow system` uses your system's own look, light or dark as the system is. `Light` and `Dark` hold it at one of them. `Custom` uses the theme chosen below. |
+| `Appearance` | `Follow system` uses your system's own look, light or dark as the system is. On Linux it uses the application's standard theme, light or dark as the desktop is. `Light` and `Dark` hold it at one of them. `Custom` uses the theme chosen below. |
 | `Custom theme mode` | With `Custom` only: whether to use your `Light` or your `Dark` theme. |
 | `Light mode theme`, `Dark mode theme` | With `Custom` only: the theme for each mode. Choosing one also switches to that mode. |
 
 <!-- screenshot: Settings showing Appearance ▸ Appearance on a Mac: the Accessibility group with "macOS is set to" and the three "Choose time signatures with" choices, the Paper and ink group, and the Theme group with Custom chosen so the three theme rows are live -->
+
+### On Linux
+
+**Light and dark.** `Follow system` takes the desktop's light or dark setting. If the desktop does not say which it prefers, the window is light.
+
+If the window stays light on a dark desktop, look at `Appearance`. Version 4.1 and earlier could choose `Custom` for you the first time it ran on a GNOME desktop. Choose `Follow system` instead.
+
+**Display scale.** The window is drawn at your desktop's display scale, including in-between settings such as 150%. The page is scaled with it, at `Actual Size` too. The application takes the scale from the desktop, and has no setting for it.
+
+Both are read when the application starts. If you change either on the desktop, restart the application.
 
 ### The Language pane
 
@@ -81,6 +91,7 @@ Windows you open after choosing `OK` are in the new language. The menus keep the
 | `Automatic file saving` | Saves your changes into the score's own file in the background, about three seconds after you stop working, and at least once a minute while you keep going. A score that has never been saved has no file yet, so save it once yourself. A score from 3.6 or earlier is not saved this way until you have saved it once yourself. See [Files and Older Scores](topic:files). |
 | `Prefer saving scores on creation` | Ticked, the `Create New Score` window opens with `Save generated score` ticked, so a new score asks at once where to save it. See [Starting a Score](topic:new-score). |
 | `Tell me when an older score is brought up to date` | When a score ran on to a second page in version 3, the items of its header were copied on to the later pages. Version 4 makes a header for every tune instead, so those copies are always removed when such a score is opened. Ticked, you are told, and the score stays read-only until you save it under a new name. Unticked, it is done silently and the score can be saved over its own file. See [Files and Older Scores](topic:files). |
+| `Ask before removing an instrument that has music` | Unticking an instrument in a staff line's `Instruments` menu removes it from that line, with everything written for it. Ticked, you are asked first whenever music would be deleted, and offered hiding the instrument instead. Unticked, the music is removed straight away, and `Edit` ▸ `Undo` brings it back. |
 
 ## Libraries
 
@@ -167,8 +178,8 @@ A take is a recording of you playing along with a score. Takes are assembled int
 | Control | What it does |
 |---|---|
 | `Takes are kept in` | Shows the folder in use. |
-| `Take folder` | `Change…` chooses a folder of your own. |
-| `Keep takes with my library` | Keeps takes in your library folder instead. |
+| `Take folder` | `Change…` chooses a folder of your own. Choosing one unticks the box below. |
+| `Keep takes in my library folder (Libraries → Location)` | Keeps takes in a `takes` folder inside your library folder instead. Ticking it empties `Take folder`. The line under the box names the folder takes will go to. If you have not moved your library folder, that is where they go already. |
 | `Kept so far` | Shows how many takes are kept and how much room they use. |
 | `Remove old takes` | `Never`, `Older than 7 days`, `Older than a month` or `Older than a year`. Older takes go to the Trash each time the application starts. The newest take is never removed. |
 
@@ -180,6 +191,7 @@ Recordings are large, around a gigabyte an hour, so they are kept on this comput
 |---|---|
 | `Share anonymous usage data` | Ticked, the application sends anonymous data about which features are used. Ticked as installed. |
 | `Check for updates` | Ticked, the application looks for a newer version in the background and tells you when there is one. Ticked as installed. `Help` ▸ `Check for Updates…` looks at once. |
+| `Log debug messages` | Writes more detail to the application's log, for investigating a problem. The log stays on your computer. `Help` ▸ `Show Log Folder` shows where it is. |
 | `View Privacy Notice` | Opens the privacy notice inside the application. It says what the usage data is and what is done with it. |
 | `View End User License Agreement` | Opens the licence agreement inside the application. |
 
@@ -200,7 +212,8 @@ Each control is described in [Score Properties](topic:score-properties). Only th
 | `Score` | `Reset All Options to Default Values` | Puts the new-score defaults on all eight panes back to those the application came with. `Author` and `Band` become `Author name` and `Band`. The instruments go back to a single snare line, and the header and footer design for new scores go back to the default. No design you have kept is deleted: each stays in its library to be chosen again. Nothing is written until `OK`. |
 | `Notation` | `General layout:`, `Inline time signature` | Can be changed here. In a score they are fixed when it is made. |
 | `Notation` | `Anacrusis (%):` | The anacrusis the New Score window offers, as a percentage of the line. Empty means none. |
-| `Notation` | The instruments | What each new score is written for. See [Instruments and Staves](topic:instruments). |
+| `Notation` | `Use repeats in parts` | Whether the parts of a new score are written once, with repeat dots. |
+| `Notation` | The instruments | What each new score is written for. `Instrument` in the New Score window starts at the first one listed. See [Instruments and Staves](topic:instruments). |
 | `Engraving` | `Distribute staff lines evenly` | Can always be ticked here. In a score it needs one page and one tune. |
 | `Watermark` | `Set as Default` | Makes the selected library picture the one new scores use. It is marked `(default)`. |
 | `Watermark` | `New scores reference the default watermark instead of embedding it (smaller files)` | Ticked, a new score names the default picture and does not carry a copy of it. |

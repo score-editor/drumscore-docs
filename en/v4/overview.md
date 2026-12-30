@@ -4,7 +4,7 @@ topic: overview
 summary: What Drum Score Editor is, where to start, the parts of the window, and what each page of this guide covers.
 ---
 
-Drum Score Editor is a program for writing pipe band drum scores for snare, tenor and bass. It writes them the way they are written by hand, with the rudiments and marks of pipe band drumming. You type the notes, and it engraves them, spaces them and puts them on the page. It prints and makes PDFs, and the Studio Edition exports to other formats as well. It runs on Mac, Windows and Linux.
+Drum Score Editor is a program for writing pipe band drum scores for snare, tenor and bass. It writes them the way they are written by hand, with the rudiments and marks of pipe band drumming. It can also write for a drum kit, on a five-line stave. You type the notes, and it engraves them, spaces them and puts them on the page. It prints and makes PDFs, and the Studio Edition exports to other formats as well. It runs on Mac, Windows and Linux.
 
 ## Where to start
 
@@ -22,12 +22,12 @@ From the top:
 
 - **The menu bar** is `File`, `Edit`, `View` and `Help`, with `Window` on a Mac. Most commands for a thing are not here. They are on the menu you get by right-clicking it. See [What’s New in Version 4](topic:whats-new).
 - **The `Standard Toolbar`** is about the file: new, open, save, print, PDF and `Properties`, then undo and redo, cut, copy and paste, and zoom. Show or hide it with `View` ▸ `Show` ▸ `Standard Toolbar`. See [Files and Older Scores](topic:files) and [Printing and Export](topic:export).
-- **The `Editing Toolbar`** is about the music. Its buttons put marks on the notes you have selected: rolls, dots, ties, triplets, beams, unison, hairpins, accents and grace notes. Two more nudge the selection, and ten highlight pens are at the right-hand end. Show or hide it with `View` ▸ `Show` ▸ `Editing Toolbar`. See [Rudiments, Rolls and Tuplets](topic:rudiments).
+- **The `Editing Toolbar`** is about the music. Its buttons put marks on the notes you have selected: rolls, dots, ties, triplets, beams, unison, hairpins, accents and grace notes. Two more nudge the selection, and ten highlight pens are at the right-hand end. While the notes selected are a drum kit's, it also has a button for each piece of the kit. Show or hide it with `View` ▸ `Show` ▸ `Editing Toolbar`. See [Rudiments, Rolls and Tuplets](topic:rudiments).
 - **The score** is in the middle, in a tab that carries its name. Each score you open has a tab of its own. See [Files and Older Scores](topic:files).
 - **The `Note Toolbox`** is at the right. Its `Notes` tab writes notes, rests, barlines and time signatures, and its `Tenor` tab holds the tenor flourishes. Show or hide it with `View` ▸ `Show` ▸ `Note Toolbox`. See [Entering Notes](topic:entering-notes).
 - **The `Rudiments` panel** is at the left. It holds phrases you use often, ready to drag into a score. It is part of the Studio Edition. Show or hide it with `View` ▸ `Show` ▸ `Rudiments`. See [Rudiments, Rolls and Tuplets](topic:rudiments).
-- **The `Quick Play` buttons** are above the note toolbox. They run a cursor through the music at the tunes' tempos, and record you playing along. They are part of the Studio Edition. Show or hide them with `View` ▸ `Show` ▸ `Quick Play`. See [What’s New in Version 4](topic:whats-new).
-- **The `Status Bar`** is along the bottom. It says whether the score is saved, and has room for a short message, such as what Beautify left alone. Show or hide it with `View` ▸ `Show` ▸ `Status Bar`.
+- **The `Quick Play` buttons** are above the note toolbox. They run a cursor through the music at the tunes' tempos, and record you playing along. They follow repeats, and segno, coda, D.C. and D.S. marks. They are part of the Studio Edition. Show or hide them with `View` ▸ `Show` ▸ `Quick Play`. See [What’s New in Version 4](topic:whats-new).
+- **The `Status Bar`** is along the bottom. It says whether the score is saved, and has room for a short message, such as what Beautify left alone or why something could not be done. With the caret on a drum kit's line it names the piece at the caret's height. Show or hide it with `View` ▸ `Show` ▸ `Status Bar`.
 
 ## How you work in it
 
@@ -41,8 +41,8 @@ There is a caret in the music, and a key or a toolbox button writes a note there
 | [Starting a Score](topic:new-score) | The two steps of a new score: the tune type, time signature and tempo, then the title, parts and layout. |
 | [Entering Notes](topic:entering-notes) | The caret, the note keys and the note toolbox, then selecting, moving, copying, deleting, beaming and the Bar Audit. |
 | [Rudiments, Rolls and Tuplets](topic:rudiments) | Flams, drags and ruffs, rolls, accents, dynamics, ties, tuplets, unison, highlight pens, tenor flourishes and rudiment libraries. |
-| [Instruments and Staves](topic:instruments) | Snare, tenor and bass together on one system, the tenor on five lines, and showing one instrument by itself. |
-| [Layout and Spacing](topic:layout) | Beautify and locking bars, moving notes by hand, staff lines, bars and parts, line heights, paper and margins, and how music runs from page to page. |
+| [Instruments and Staves](topic:instruments) | Snare, tenor and bass together on one system, the tenor on five lines, the drum kit, and showing one instrument by itself. |
+| [Layout and Spacing](topic:layout) | Beautify and locking bars, moving notes by hand, staff lines, bars and parts, segno and coda marks, line heights, paper and margins, and how music runs from page to page. |
 | [Text and Headers](topic:text-and-headers) | Tune headers and the page footer, text tags on the music, pictures, the watermark, saved designs, and page, line and part numbers. |
 | [Score Properties](topic:score-properties) | Every setting that belongs to one score, pane by pane, and the tunes the score holds. |
 | [Settings](topic:settings) | The licence, appearance and language, saving, your libraries and music fonts, recording, privacy, and what a new score starts with. |

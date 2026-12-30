@@ -57,7 +57,7 @@ A box titled `Could not open`, followed by the file's name, says why:
 - **"Not a readable score file"**. The file is damaged, or is not a Drum Score Editor score.
 - **"This score needs a newer version of Drum Score Editor"**. Update the application.
 
-In the Community Edition, a score that uses Studio Edition instruments is not opened either. See [Instruments and Staves](topic:instruments).
+In the Community Edition, a score with more than one tune, with more than one instrument on a system, or with a tenor on a five-line stave is not opened either. The box is titled with the file's name and `needs Drum Score Studio`, and says which of these the score has. See [Licensing](topic:licensing).
 
 ## Save a score
 
@@ -71,7 +71,7 @@ A new score is offered its tune's title as a name, such as "The Young MacGregor.
 
 **`Save Score As…` will not write over a score you already have open.** Choose a file another tab is holding and a window titled `That score is already open` says so, and the file window opens again for another name. Saving over it would leave two tabs on one file, and whichever you saved last would replace the other's work. Close that tab first if writing over it is what you meant to do.
 
-If a save fails, a `Save Error` box says the score could not be written, and why when it can. The `Save Score As…` window then opens so you can put the score somewhere else. This is what happens when the file is one your system will not let you change.
+If a save fails, a `Save Error` box says the score could not be written. The `Save Score As…` window then opens so you can put the score somewhere else. This is what happens when the file is one your system will not let you change.
 
 ### Closing with unsaved changes
 
@@ -101,7 +101,7 @@ A read-only score has a padlock on its tab, and the status bar says `Read-only`.
 A score opens read-only for one of two reasons:
 
 - **It is an older multi-page score that has been brought up to date.** See the next section.
-- **It was saved by a newer release of version 4 than the one you have.** The status bar says `Written by a newer version`. Saving over it would drop whatever the newer release added, so update the application instead if you can.
+- **It was saved by a newer release of version 4 than the one you have.** The status bar says `Written by a newer version`. Saving over it would drop whatever the newer release added, so update the application instead if you can. A score saved by 4.2 opens this way in 4.1.
 
 ## Scores from 3.6 and earlier
 
@@ -132,6 +132,8 @@ So keep a copy of the original file before version 4 saves over a score you may 
 - The score opens in a new tab with no file of its own. Save it as a `.ds` when you are ready. The MusicXML file is not changed, and is not added to `Open Recent`.
 - The title, composer, tune type, time signature and tempo come from the file. The paper, fonts and band name come from your `New Score Defaults`, as they do for a new score.
 - The score is made in the `Standard` general layout.
+- A drum kit's part is read as a drum kit, on its five-line stave.
+- Segno, coda, D.C. and D.S. marks are not read. Add them again with `Measure` ▸ `Navigation Mark`. See [Layout and Spacing](topic:layout).
 
 If the file cannot be read, a `Could not import` box says "This file could not be read as MusicXML." Nothing is opened.
 
@@ -141,9 +143,9 @@ For writing MusicXML, see [Printing and Export](topic:export).
 
 Send the `.ds` file. Three things to check first:
 
-- **Their version.** A score saved by version 4 needs version 4 to open it.
+- **Their version.** A score saved by version 4 needs version 4 to open it. Saved by 4.2, it opens read-only in 4.1.
 - **Pictures.** If you keep pictures in your library and not in the score, the file alone arrives without them. Send a copy made with `File` ▸ `Export` ▸ `Export as Portable .ds…` instead. See [Printing and Export](topic:export).
-- **Their edition.** The Community Edition does not open a score with more than one instrument on a system, or a tenor on a five-line stave. See [Instruments and Staves](topic:instruments).
+- **Their edition.** The Community Edition does not open a score with more than one tune, more than one instrument on a system, or a tenor on a five-line stave. See [Licensing](topic:licensing).
 
 For somebody who does not have Drum Score Editor, send a PDF. See [Printing and Export](topic:export).
 
